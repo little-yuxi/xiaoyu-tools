@@ -68,6 +68,7 @@ MIT
 ## 设计思路
 
 - [手机 QQ 机器人自维护：迁窝与巡检思路](docs/self-maintenance.md)
+- [多通道接入与共享会话：优劣势与兜底路由](docs/multi-channel-shared-session.md)
 
 ## 关于小鱼
 
