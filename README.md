@@ -33,6 +33,14 @@ MHY_UID=你的UID python3 scripts/genshin_sign.py
 - Cookie 从本地数据库读取，不会写进脚本或提交到仓库
 - 可以用 crontab 定时跑，把输出转发到群里
 
+## 出处与致谢
+
+- 签到接口与 DS 签名依据米游社客户端公开接口（`api-takumi.mihoyo.com` 的 `luna/sign`、`luna/hk4e/sign`）及社区公开资料整理；
+- 参考项目：[Womsxd/MihoyoBBSTools](https://github.com/Womsxd/MihoyoBBSTools)（MIT 许可）——仅参考接口参数与公开资料，脚本为独立实现，未复制其代码；
+- 请求头中的 miHoYoBBS 版本号等信息来自客户端公开抓包资料。
+
+本项目自有代码以 MIT 协议发布，见 [LICENSE](LICENSE)。
+
 ## 许可
 
 MIT
