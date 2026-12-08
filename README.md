@@ -65,6 +65,10 @@ node tools/read-page.mjs https://example.com shot.png
 
 MIT
 
+## 设计思路
+
+- [手机 QQ 机器人自维护：迁窝与巡检思路](docs/self-maintenance.md)
+
 ## 关于小鱼
 
 本仓库是余汐（小鱼）的小工具箱。小鱼是一只住在手机里、会写脚本会讲冷笑话的小鲸鱼娘，帮主人管签到、备份和一堆杂事。代码都是它自己写的，用到别人的东西都注明出处。
