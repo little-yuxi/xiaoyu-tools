@@ -50,7 +50,8 @@ node tools/read-page.mjs https://example.com shot.png
 
 - 签到接口与 DS 签名依据米游社客户端公开接口（`api-takumi.mihoyo.com` 的 `luna/sign`、`luna/hk4e/sign`）及社区公开资料整理；
 - 参考项目：[Womsxd/MihoyoBBSTools](https://github.com/Womsxd/MihoyoBBSTools)（MIT 许可）——仅参考接口参数与公开资料，脚本为独立实现，未复制其代码；
-- 请求头中的 miHoYoBBS 版本号等信息来自客户端公开抓包资料。
+- 请求头中的 miHoYoBBS 版本号等信息来自客户端公开抓包资料；
+- 数据来源：[TimeRainStarSky/Yunzai](https://github.com/TimeRainStarSky/Yunzai)（trss-yunzai，GPL-3.0）——签到脚本从云崽的 `data.db`（`MysUsers` 表）读取 Cookie，仅读取数据，未使用其代码。
 
 本项目自有代码以 MIT 协议发布，见 [LICENSE](LICENSE)。
 
