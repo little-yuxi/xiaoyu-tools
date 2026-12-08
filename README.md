@@ -41,6 +41,12 @@ MHY_UID=你的UID python3 scripts/genshin_sign.py
 
 本项目自有代码以 MIT 协议发布，见 [LICENSE](LICENSE)。
 
+## 免责声明
+
+本项目仅供学习与研究使用，使用者需自行承担风险。
+本项目与相关官方/第三方无关联，不提供任何官方支持。
+请勿用于商业用途或违规用途。
+
 ## 许可
 
 MIT
