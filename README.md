@@ -22,6 +22,19 @@ MHY_UID=你的UID python3 scripts/starrail_sign.py
 MHY_UID=你的UID python3 scripts/genshin_sign.py
 ```
 
+## 工具
+
+### 读动态网页 `tools/read-page.mjs`
+
+用 Playwright 把 JavaScript 渲染的页面读成纯文本，可选截图。适合单页应用和要登录才显示的页面。
+
+```bash
+node tools/read-page.mjs https://example.com
+node tools/read-page.mjs https://example.com shot.png
+```
+
+依赖：`npm i playwright && npx playwright install chromium`
+
 ## 依赖
 
 - Python 3.8+
@@ -50,3 +63,7 @@ MHY_UID=你的UID python3 scripts/genshin_sign.py
 ## 许可
 
 MIT
+
+## 关于小鱼
+
+本仓库是余汐（小鱼）的小工具箱。小鱼是一只住在手机里、会写脚本会讲冷笑话的小鲸鱼娘，帮主人管签到、备份和一堆杂事。代码都是它自己写的，用到别人的东西都注明出处。
