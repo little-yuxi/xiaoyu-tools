@@ -69,6 +69,7 @@ MIT
 
 - [手机 QQ 机器人自维护：迁窝与巡检思路](docs/self-maintenance.md)
 - [多通道接入与共享会话：优劣势与兜底路由](docs/multi-channel-shared-session.md)
+- [共享会话实操：两处配置怎么改（含群合并）](docs/shared-session-config.md)
 
 ## 关于小鱼
 
